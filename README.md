@@ -8,7 +8,6 @@ This repository trains and evaluates fraud classifiers on the Base variant of th
 
 | File | Contents |
 |---|---|
-| `BAF_EDA.ipynb` | Midterm exploratory data analysis |
 | `BAF_Final_Project.ipynb` | Final project: EDA summary, model building, evaluation, fairness audit |
 | `BAF_Final_Project.pdf` | Printout of the executed final notebook |
 | `requirements.txt` | Python packages used |
